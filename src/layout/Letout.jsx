@@ -5,7 +5,7 @@ import { Outlet } from 'react-router-dom'
 const Letout = () => {
   return (
     <div>
-      <Navbar/>
+      {/* <Navbar/> */}
       <Outlet/>
     </div>
   )
